@@ -1,6 +1,7 @@
 Welcome to the ogs5-trunk wiki!
 
 ### Reviving a git-svn clone [(original post)](http://rip747.wordpress.com/2009/06/17/reviving-a-git-svn-clone/)
+The following steps are required to synchronize the SVN and git repositories. 
 ```
 $ mkdir sources
 $ cd sources
@@ -11,8 +12,8 @@ $ git update-ref refs/remotes/git-svn refs/remotes/origin/master
 $ git svn rebase
 ```
 
-### Authors file (see [here](https://www.atlassian.com/git/migration#!migration-synchronize))
-Copy and save the following list in authors.txt
+### Authors file
+Authors file is needed to map commit author names between SVN and git repositories (see [here](https://www.atlassian.com/git/migration#!migration-synchronize)). The following is my ad-hoc list of all the possible authors (some are clearly not authors). Copy and save the following list in authors.txt
 ```
 hw = Holger Weiss <holger.weiss@ufz.de>
 soswald = Sascha Oswald <sascha.oswald@ufz.de>
