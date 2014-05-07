@@ -1,8 +1,8 @@
 Welcome to the ogs5-trunk wiki!
 
-### Reviving a git-svn clone [(original post)](http://rip747.wordpress.com/2009/06/17/reviving-a-git-svn-clone/)
+### Connect your Git repository to Subversion [(original post)](http://rip747.wordpress.com/2009/06/17/reviving-a-git-svn-clone/)
 The following steps are required to synchronize the SVN and git repositories. 
-```
+``` bash
 $ mkdir sources
 $ cd sources
 $ git clone git@github.com:envinf/ogs5-trunk.git
@@ -11,6 +11,10 @@ $ git config svn.authorsfile ../authors.txt
 $ git update-ref refs/remotes/git-svn refs/remotes/origin/master
 $ git svn rebase
 ```
+
+Now you can sync the current branch (use **always** the **master** branch!) to Subversion with `git svn dcommit` (you may also want to append `--dry-run` to the command to see what gets synced before you actually sync).
+
+To sync changes from Subversion to Git use `git svn rebase`.
 
 ### Authors file
 Authors file is needed to map commit author names between SVN and git repositories (see [here](https://www.atlassian.com/git/migration#!migration-synchronize)). The following is my ad-hoc list of all the possible authors (some are clearly not authors). Copy and save the following list in authors.txt
@@ -151,5 +155,4 @@ boettche = Norbert Boettcher <norbert.boettcher@ufz.de>
 extpfeif = Unknown <unknown@email>
 extmassm = Unknown <unknown@email>
 ```
-
 
