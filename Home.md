@@ -11,7 +11,7 @@ $ git update-ref refs/remotes/git-svn refs/remotes/origin/master
 $ git svn rebase
 ```
 
-### Authors file
+### Authors file (see [here](https://www.atlassian.com/git/migration#!migration-synchronize))
 Copy and save the following list in authors.txt
 ```
 hw = Holger Weiss <holger.weiss@ufz.de>
