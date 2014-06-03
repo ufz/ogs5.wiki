@@ -16,6 +16,19 @@ Now you can sync the current branch (use **always** the **master** branch!) to S
 
 To sync changes from Subversion to Git use `git svn rebase`.
 
+### Commit to SVN repository
+It's recommended to push git commits to a SVN repository from a release or develop branch rather than from master as below. This way makes SVN keep commit tree simple (`dcommit` always changes SHA of the last commit by adding SVN rev.) and store all git commits separately (see [here](http://www.paperplanes.de/2008/5/7/git_bits_things_you_should.html)). 
+
+``` bash
+$ git checkout my_branch
+.....working....
+$ git svn rebase
+$ git svn dcommit
+$ git checkout master
+$ git svn rebase
+$ git branch -d my_branch
+```
+
 ### Authors file
 Authors file is needed to map commit author names between SVN and git repositories (see [here](https://www.atlassian.com/git/migration#!migration-synchronize)). The following is my ad-hoc list of all the possible authors (some are clearly not authors). Copy and save the following list in authors.txt
 ```
