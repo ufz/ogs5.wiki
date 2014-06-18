@@ -23,9 +23,10 @@ It's recommended to push git commits to a SVN repository from a release or devel
 $ git checkout my_branch
 .....working....
 $ git svn rebase
-$ git svn dcommit
+$ git svn dcommit --add-author-from
 $ git checkout master
-$ git svn rebase
+$ git svn rebase --use-log-author
+$ git push master origin
 $ git branch -d my_branch
 ```
 
