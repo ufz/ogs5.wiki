@@ -32,7 +32,7 @@ It's recommended to push git commits to a SVN repository from a release or devel
 ``` bash
 $ git checkout my_branch
 .....working....
-$ git svn rebase
+$ git svn rebase --use-log-author
 $ git svn dcommit --add-author-from
 $ git checkout master
 $ git svn rebase --use-log-author
