@@ -38,7 +38,7 @@ $ git svn dcommit --add-author-from
 $ git checkout master
 $ git svn fetch --use-log-author
 $ git svn rebase
-$ git push master origin
+$ git push origin master
 $ git branch -d my_branch
 ```
 
