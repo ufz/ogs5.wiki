@@ -10,7 +10,7 @@ ln -s /opt/ogs/ogs5-libs Libs
 cmake ../sources/ -DOGS_FEM_MKL=ON -DPARALLEL_USE_OPENMP=ON -DMKL_DIR=/opt/intel/mkl -DOGS_DONT_USE_VTK=ON
 ```
 
-### Change logs from git log
+### Generating change logs from git log (temporal approach and to be improved)
 ```
 git log --pretty=format:'[%s] %b' --merges --after={2014-06-27} --first-parent
 ```
