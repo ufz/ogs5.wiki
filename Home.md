@@ -10,6 +10,12 @@ ln -s /opt/ogs/ogs5-libs Libs
 cmake ../sources/ -DOGS_FEM_MKL=ON -DPARALLEL_USE_OPENMP=ON -DMKL_DIR=/opt/intel/mkl -DOGS_DONT_USE_VTK=ON
 ```
 
+### Change logs from git log
+```
+git log --pretty=format:'[%s] %b' --merges --after={2014-06-27} --first-parent
+```
+
+
 ### Connect your Git repository to Subversion [(original post)](http://rip747.wordpress.com/2009/06/17/reviving-a-git-svn-clone/)
 The following steps are required to synchronize the SVN and git repositories. 
 ``` bash
