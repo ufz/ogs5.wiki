@@ -186,5 +186,6 @@ waltherm = Marc Walther <marc.walther@ufz.de>
 boettche = Norbert Boettcher <norbert.boettcher@ufz.de> 
 extpfeif = Unknown <unknown@email>
 extmassm = Unknown <unknown@email>
+laubeg = Gerrit Laube <gerrit.laube@ufz.de>
 ```
 
