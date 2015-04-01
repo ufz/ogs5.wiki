@@ -51,6 +51,7 @@ $ git branch -d my_branch
 ### Authors file
 Authors file is needed to map commit author names between SVN and git repositories (see [here](https://www.atlassian.com/git/migration#!migration-synchronize)). The following is my ad-hoc list of all the possible authors (some are clearly not authors). Copy and save the following list in authors.txt
 ```
+hew = Wenkui He <wenkui.he@ufz.de>
 hw = Holger Weiss <holger.weiss@ufz.de>
 soswald = Sascha Oswald <sascha.oswald@ufz.de>
 kalbus = Edda Kalbus <edda.kalbus@ufz.de>
