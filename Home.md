@@ -21,10 +21,13 @@ The following steps are required to synchronize the SVN and git repositories.
 ``` bash
 $ mkdir sources
 $ cd sources
-$ git clone git@github.com:envinf/ogs5-trunk.git
+$ git clone (your GitHub repository)
+$ git remote add ufz git@github.com:envinf/ogs5-trunk.git
+$ git fetch ufz
+$ git checkout master
 $ git svn init https://svn.ufz.de/svn/ogs/trunk/sources 
 $ git config svn.authorsfile ../authors.txt
-$ git update-ref refs/remotes/git-svn refs/remotes/origin/master
+$ git update-ref refs/remotes/git-svn refs/remotes/ufz/master
 $ git svn rebase
 ```
 
@@ -47,6 +50,9 @@ $ git svn rebase
 $ git push origin master
 $ git branch -d my_branch
 ```
+
+`git svn rebase` may fail if your branch is not made on the top of master branch. In that case, you need to move new commits on the same commit tree as master branch by invoking `git rebase -i master`. In the interaction mode, you need to delete old commits and keep only new commits which don't exist in the SVN repository.
+
 
 ### Authors file
 Authors file is needed to map commit author names between SVN and git repositories (see [here](https://www.atlassian.com/git/migration#!migration-synchronize)). The following is my ad-hoc list of all the possible authors (some are clearly not authors). Copy and save the following list in authors.txt
