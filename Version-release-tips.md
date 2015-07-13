@@ -40,6 +40,12 @@ $ git push ufz master
 $ git branch -d my_branch
 ```
 
+If any directory was deleted in git commits, you need to manually delete those directories using svn commands after `git svn dcommit`
+``` bash
+$ svn delete (directory name)
+$ svn commit -m "delete empty directories" 
+```
+
 `git svn rebase` may fail if your branch is not made on the top of master branch. In that case, you need to move new commits on the same commit tree as master branch by invoking `git rebase -i master`. In the interaction mode, you need to delete old commits and keep only new commits which don't exist in the SVN repository.
 
 
