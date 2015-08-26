@@ -1,5 +1,11 @@
-# Links
+## Getting Started
 
-- [General homepage](http://www.opengeosys.org)
-- [Internal wiki](https://svn.ufz.de/ogs)
-- [Developer guide](http://devguide.opengeosys.org)
+## Benchmarking
+
+- [[Introduction|Benchmarking introduction]]
+- [[Add a benchmark]]
+
+## Misc
+
+- [[Compilation tips]]
+- [[Version release tips]]
