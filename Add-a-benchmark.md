@@ -3,7 +3,7 @@ Benchmarks are configured in TODO where each Benchmark author has a `.cmake` fil
 ```cmake
 Benchmark(AUTHOR NB
 	PATH T/T_1D_axi
-	REQUIRED_CMAKE_OPTION OGS_FEM
+	REQUIRED_CMAKE_OPTIONS OGS_FEM
 	RUNTIME 1
 	OUTPUT_FILES T_1D_axi_domain_line.tec)
 ```
